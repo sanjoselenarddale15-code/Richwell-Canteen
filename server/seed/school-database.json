@@ -1,0 +1,42 @@
+[
+  {
+    "studentId": "260159",
+    "name": "Jason Munsayac Enriquez",
+    "course": "BSIT",
+    "year": 1,
+    "section": "A",
+    "enrollmentStatus": "Enrolled",
+    "schoolYear": "2026-2027",
+    "semester": "1st Semester"
+  },
+  {
+    "studentId": "260220",
+    "name": "Angelo Sta Cruz Flores",
+    "course": "BSIT",
+    "year": 1,
+    "section": "A",
+    "enrollmentStatus": "Enrolled",
+    "schoolYear": "2026-2027",
+    "semester": "1st Semester"
+  },
+  {
+    "studentId": "211690",
+    "name": "Lenard Dale Sambile San Jose",
+    "course": "BSIT",
+    "year": 4,
+    "section": "A",
+    "enrollmentStatus": "Enrolled",
+    "schoolYear": "2026-2027",
+    "semester": "1st Semester"
+  },
+  {
+    "studentId": "260075",
+    "name": "Jayson John Cuevas Umampang",
+    "course": "BSIT",
+    "year": 1,
+    "section": "A",
+    "enrollmentStatus": "Enrolled",
+    "schoolYear": "2026-2027",
+    "semester": "1st Semester"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "egg-rice",
+    "name": "Egg with Rice",
+    "description": "Fried egg served with steamed rice.",
+    "price": 40,
+    "image": "images/products/egg-rice.jpg",
+    "category": "meals",
+    "tags": ["popular"],
+    "available": true
+  },
+  {
+    "id": "siomai-rice",
+    "name": "Siomai with Rice",
+    "description": "Siomai served with steamed rice.",
+    "price": 50,
+    "image": "images/products/siomai-rice.jpg",
+    "category": "meals",
+    "tags": ["popular"],
+    "available": true
+  },
+  {
+    "id": "skyflakes",
+    "name": "Skyflakes",
+    "description": "Classic Filipino cracker biscuits.",
+    "price": 15,
+    "image": "images/products/skyflakes.jpg",
+    "category": "biscuits",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "fita",
+    "name": "Fita",
+    "description": "Salty round biscuit snack.",
+    "price": 12,
+    "image": "images/products/fita.jpg",
+    "category": "biscuits",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bottled-water",
+    "name": "Bottled Water",
+    "description": "Purified drinking water.",
+    "price": 20,
+    "image": "images/products/bottled-water.jpg",
+    "category": "drinks",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pepsi",
+    "name": "Pepsi",
+    "description": "Chilled Pepsi cola.",
+    "price": 30,
+    "image": "images/products/pepsi.jpg",
+    "category": "drinks",
+    "tags": ["popular"],
+    "available": true
+  },
+  {
+    "id": "mountain-dew",
+    "name": "Mountain Dew",
+    "description": "Chilled Mountain Dew.",
+    "price": 30,
+    "image": "images/products/mountain-dew.jpg",
+    "category": "drinks",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "chippy",
+    "name": "Chippy",
+    "description": "Crunchy corn chips.",
+    "price": 18,
+    "image": "images/products/chippy.jpg",
+    "category": "chips",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "chicharon",
+    "name": "Chicharon",
+    "description": "Crispy pork crackling.",
+    "price": 30,
+    "image": "images/products/chicharon.jpg",
+    "category": "chips",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "ice-cream-cups",
+    "name": "Ice Cream Cups",
+    "description": "Creamy ice cream in a cup.",
+    "price": 35,
+    "image": "images/products/ice-cream-cups.jpg",
+    "category": "ice-cream",
+    "tags": ["popular"],
+    "available": true
+  },
+  {
+    "id": "popsicles",
+    "name": "Popsicles",
+    "description": "Frozen popsicle treats.",
+    "price": 20,
+    "image": "images/products/popsicles.jpg",
+    "category": "ice-cream",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "ballpen",
+    "name": "Ballpen",
+    "description": "Standard blue or black ballpen.",
+    "price": 10,
+    "image": "images/products/ballpen.jpg",
+    "category": "school-supply",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "notebook",
+    "name": "Notebook",
+    "description": "80-leaf ruled notebook.",
+    "price": 25,
+    "image": "images/products/notebook.jpg",
+    "category": "school-supply",
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pandesal",
+    "name": "Pandesal",
+    "description": "Soft Filipino bread rolls.",
+    "price": 8,
+    "image": "images/products/pandesal.jpg",
+    "category": "bread",
+    "tags": ["popular"],
+    "available": true
+  },
+  {
+    "id": "ensaymada",
+    "name": "Ensaymada",
+    "description": "Sweet soft bread with cheese.",
+    "price": 20,
+    "image": "images/products/ensaymada.jpg",
+    "category": "bread",
+    "tags": [],
+    "available": true
+  }
+]
