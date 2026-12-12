@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- Student kiosk: browse menu and add items to cart -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu – Richwell Canteen</title>
+  <meta name="description" content="Order food and supplies from Richwell Canteen cafeteria kiosk.">
+  <link rel="icon" href="../images/richwell-shield.png" type="image/png">
+  <link rel="apple-touch-icon" href="../images/richwell-shield.png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="portal-body">
+  <header>
+    <nav class="portal-nav" aria-label="Student navigation">
+      <div class="nav-container">
+        <a href="../index.html" class="portal-logo">
+          <img src="../images/richwell-shield.png" alt="Richwell Colleges" class="logo-img">
+          Richwell <span>Colleges</span>
+        </a>
+        <ul class="portal-links">
+          <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
+          <li>
+            <a href="cart.html">
+              Cart
+              <span class="portal-badge portal-cart-count" style="display:none">0</span>
+            </a>
+          </li>
+          <li>
+            <button type="button" class="nav-start-over" id="nav-start-over" style="display:none">
+              Start Over
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Menu</h1>
+    <p class="menu-intro">Order like a kiosk — enter details, choose Dine-in or Take-out, then pick your food.</p>
+
+    <section id="kiosk-identity" class="kiosk-identity" aria-label="Student identity"></section>
+
+    <div id="kiosk-menu-lock" class="kiosk-menu-lock" role="status">
+      <p>Complete the steps above to start ordering.</p>
+    </div>
+
+    <div class="menu-layout">
+      <aside class="menu-filters menu-sidebar" aria-label="Menu categories">
+        <p class="menu-sidebar-title">Categories</p>
+        <!-- filter buttons built by script.js from RICHWELL_CANTEEN_CATEGORIES -->
+      </aside>
+      <section id="menu-grid" class="menu-grid" aria-live="polite" aria-label="Menu items"></section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Richwell Canteen Kiosk &copy; 2026</p>
+  </footer>
+
+  <div id="portal-cart-bar" class="portal-cart-bar" aria-live="polite">
+    <div class="portal-cart-bar-info">
+      <span><span id="portal-cart-bar-count">0</span> items in cart</span>
+      <small>Total <span id="portal-cart-bar-total">₱0.00</span></small>
+    </div>
+    <a href="cart.html" class="btn btn-sm">Go to Cart</a>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

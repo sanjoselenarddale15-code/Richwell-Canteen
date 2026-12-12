@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No-Show – Staff Panel</title>
+  <link rel="icon" href="../images/richwell-shield.png" type="image/png">
+  <link rel="apple-touch-icon" href="../images/richwell-shield.png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div id="staff-dashboard">
+    <div id="staff-header-root"></div>
+    <div class="container">
+      <div id="tab-noshow" class="staff-section active">
+        <h2 class="sales-title">No-Show Orders</h2>
+        <p class="section-subtitle">Orders that were paid but not picked up. They are not counted as sales and the items were returned to stock. The manager can refund them or order them again.</p>
+        <div class="staff-order-tools">
+          <input type="search" id="noshow-search" class="staff-search" placeholder="Search order number, name or student ID" autocomplete="off">
+          <select id="noshow-date" class="staff-filter">
+            <option value="all" selected>All dates</option>
+            <option value="today">Today</option>
+            <option value="yesterday">Yesterday</option>
+            <option value="week">Last 7 days</option>
+            <option value="custom">Pick a date…</option>
+          </select>
+          <input type="date" id="noshow-date-pick" class="staff-filter" style="display:none">
+          <select id="noshow-status" class="staff-filter">
+            <option value="no-show" selected>Waiting for action</option>
+            <option value="refunded">Refunded</option>
+          </select>
+        </div>
+        <p id="noshow-summary" class="section-subtitle"></p>
+        <div class="table-scroll">
+          <table class="sales-table">
+            <thead>
+              <tr>
+                <th>Order #</th>
+                <th>Customer</th>
+                <th>Items</th>
+                <th>Amount Paid</th>
+                <th>Pickup</th>
+                <th>Date</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="noshow-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/script.js"></script>
+  <script src="../js/staff.js"></script>
+</body>
+</html>

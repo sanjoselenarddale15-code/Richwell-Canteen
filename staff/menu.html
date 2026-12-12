@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu – Staff Panel</title>
+  <link rel="icon" href="../images/richwell-shield.png" type="image/png">
+  <link rel="apple-touch-icon" href="../images/richwell-shield.png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div id="staff-dashboard">
+    <div id="staff-header-root"></div>
+    <div class="container">
+      <div class="stats-row" id="stats-row"></div>
+      <div id="tab-menu" class="staff-section active">
+        <div class="staff-section-heading">
+          <div>
+            <h2>Menu Management</h2>
+            <p class="section-subtitle">Add, edit, delete, and control product availability</p>
+          </div>
+          <button class="btn btn-primary" onclick="openProductModal()">Add Product</button>
+        </div>
+        <div class="menu-layout">
+          <aside class="menu-filters menu-sidebar" id="staff-menu-filters">
+            <p class="menu-sidebar-title">Categories</p>
+          </aside>
+          <div id="menu-management-list" class="menu-management-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="product-modal" class="product-modal" aria-hidden="true">
+    <div class="product-modal-backdrop" onclick="closeProductModal()"></div>
+    <div class="product-modal-card" role="dialog" aria-modal="true">
+      <div class="product-modal-header">
+        <h2 id="product-modal-title">Add Product</h2>
+        <button type="button" class="modal-close" onclick="closeProductModal()" aria-label="Close">&times;</button>
+      </div>
+      <form id="product-form" onsubmit="saveProduct(event)">
+        <input type="hidden" id="product-id">
+        <div class="form-group">
+          <label for="product-name">Product Name</label>
+          <input id="product-name" type="text" maxlength="60" required placeholder="e.g. Chicken Burger">
+        </div>
+        <div class="form-group">
+          <label for="product-category">Category</label>
+          <select id="product-category" required>
+            <option value="">Select a category</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="product-price">Price (₱)</label>
+          <input id="product-price" type="number" min="0.01" step="0.01" required placeholder="50.00">
+        </div>
+        <p class="section-subtitle">Product image location is generated automatically from the product name.</p>
+        <label class="modal-checkbox">
+          <input id="product-available" type="checkbox" checked>
+          Product is available
+        </label>
+        <div class="product-modal-actions">
+          <button type="button" class="btn btn-outline" onclick="closeProductModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Product</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+  <script src="../js/staff.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders – Staff Panel</title>
+  <link rel="icon" href="../images/richwell-shield.png" type="image/png">
+  <link rel="apple-touch-icon" href="../images/richwell-shield.png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div id="staff-dashboard">
+    <div id="staff-header-root"></div>
+    <div class="container">
+      <div class="stats-row" id="stats-row"></div>
+      <div id="tab-orders" class="staff-section active">
+        <div class="staff-section-heading">
+          <div>
+            <h2>Orders</h2>
+            <p class="section-subtitle">Manage today's orders · older orders are in Sales</p>
+          </div>
+        </div>
+        <div class="staff-order-tools">
+          <input type="search" id="order-search" class="staff-search" placeholder="Type order number, name or student ID — press Enter to mark paid" autofocus autocomplete="off">
+          <select id="order-status-filter" class="staff-filter">
+            <option value="active" selected>Preparing &amp; Ready</option>
+            <option value="all">All statuses</option>
+            <option value="awaiting-payment">Awaiting Payment</option>
+            <option value="preparing">Preparing</option>
+            <option value="ready">Ready</option>
+            <option value="completed">Completed</option>
+            <option value="cancelled">Cancelled</option>
+            <option value="denied">Denied</option>
+            <option value="no-show">No-show</option>
+          </select>
+        </div>
+        <div id="kitchen-queue" class="kitchen-queue" aria-live="polite"></div>
+        <div id="pay-queue"></div>
+        <div id="orders-list"></div>
+        <div id="orders-more"></div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/script.js"></script>
+  <script src="../js/staff.js"></script>
+</body>
+</html>

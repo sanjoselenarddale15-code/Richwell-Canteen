@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- Student kiosk: review cart and place order -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart – Richwell Canteen</title>
+  <meta name="description" content="Review your Richwell Canteen cart and place an order.">
+  <link rel="icon" href="../images/richwell-shield.png" type="image/png">
+  <link rel="apple-touch-icon" href="../images/richwell-shield.png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="portal-body">
+  <header>
+    <nav class="portal-nav" aria-label="Student navigation">
+      <div class="nav-container">
+        <a href="../index.html" class="portal-logo">
+          <img src="../images/richwell-shield.png" alt="Richwell Colleges" class="logo-img">
+          Richwell <span>Colleges</span>
+        </a>
+        <ul class="portal-links">
+          <li><a href="menu.html">Menu</a></li>
+          <li>
+            <a href="cart.html" class="active" aria-current="page">
+              Cart
+              <span class="portal-badge portal-cart-count" style="display:none">0</span>
+            </a>
+          </li>
+          <li>
+            <button type="button" class="nav-start-over" id="nav-start-over" style="display:none">
+              Start Over
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Cart</h1>
+    <p class="menu-intro">Review items and checkout.</p>
+    <section id="dashboard-cart" aria-label="Cart and checkout"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Richwell Canteen Kiosk &copy; 2026</p>
+  </footer>
+
+  <div id="portal-order-more-bar" class="portal-cart-bar" aria-live="polite">
+    <div class="portal-cart-bar-info">
+      <span><span id="portal-order-more-count">0</span> items · want more?</span>
+      <small>Cart total <span id="portal-order-more-total">₱0.00</span></small>
+    </div>
+    <a href="menu.html" class="btn btn-sm">Menu</a>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

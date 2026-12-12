@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory – Staff Panel</title>
+  <link rel="icon" href="../images/richwell-shield.png" type="image/png">
+  <link rel="apple-touch-icon" href="../images/richwell-shield.png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div id="staff-dashboard">
+    <div id="staff-header-root"></div>
+    <div class="container">
+      <div class="stats-row" id="stats-row"></div>
+      <div id="tab-inventory" class="staff-section active">
+        <div class="staff-section-heading">
+          <div>
+            <h2>Inventory</h2>
+            <p id="inventory-alert" class="inventory-alert"></p>
+          </div>
+          <button class="btn btn-sm btn-primary" onclick="saveInventory()">Save Changes</button>
+        </div>
+        <div class="menu-layout">
+          <aside class="menu-filters menu-sidebar" id="inventory-category-filters">
+            <p class="menu-sidebar-title">Categories</p>
+          </aside>
+          <div class="table-scroll">
+            <table class="inventory-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Category</th>
+                  <th>Price</th>
+                  <th>Stock</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="inventory-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/script.js"></script>
+  <script src="../js/staff.js"></script>
+</body>
+</html>

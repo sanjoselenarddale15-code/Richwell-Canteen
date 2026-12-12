@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Records – Staff Panel</title>
+  <link rel="icon" href="../images/richwell-shield.png" type="image/png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div id="staff-dashboard">
+    <div id="staff-header-root"></div>
+    <div class="container">
+      <div class="staff-section active">
+        <div class="staff-section-heading">
+          <div>
+            <h2>Student Records <small>(School Database)</small></h2>
+            <p class="section-subtitle">The kiosk checks this database. Only students with status <strong>Enrolled</strong> can order.</p>
+          </div>
+          <div>
+            <button class="btn btn-sm btn-outline" onclick="resetSchoolDatabase()">Reset to default</button>
+            <button class="btn btn-sm btn-primary" onclick="openStudentModal()">Add Student</button>
+          </div>
+        </div>
+        <div class="student-toolbar">
+          <input type="search" id="student-search" placeholder="Search by name or student ID…">
+          <select id="student-status-filter"><option value="all">All statuses</option></select>
+          <span id="student-count" class="section-subtitle"></span>
+        </div>
+        <div class="table-scroll">
+          <table class="inventory-table">
+            <thead><tr><th>Student ID</th><th>Name</th><th>Course</th><th>Year</th><th>Enrollment Status</th><th></th></tr></thead>
+            <tbody id="students-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="student-modal" class="product-modal" aria-hidden="true">
+    <div class="product-modal-backdrop" onclick="closeStudentModal()"></div>
+    <div class="product-modal-card" role="dialog" aria-modal="true">
+      <div class="product-modal-header">
+        <h2 id="student-modal-title">Add Student</h2>
+        <button type="button" class="modal-close" onclick="closeStudentModal()" aria-label="Close">&times;</button>
+      </div>
+      <form id="student-form" onsubmit="saveStudent(event)">
+        <input type="hidden" id="student-orig-id">
+        <div class="form-group"><label for="student-form-id">Student ID (numbers only)</label>
+          <input id="student-form-id" type="text" inputmode="numeric" pattern="[0-9]+" maxlength="20" required></div>
+        <div class="form-group"><label for="student-form-name">Full Name</label>
+          <input id="student-form-name" type="text" maxlength="60" required></div>
+        <div class="form-group"><label for="student-form-course">Course</label>
+          <input id="student-form-course" type="text" maxlength="20" placeholder="e.g. BSIT"></div>
+        <div class="form-group"><label for="student-form-year">Year level</label>
+          <select id="student-form-year"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+        <div class="form-group"><label for="student-form-status">Enrollment status</label>
+          <select id="student-form-status"></select></div>
+        <div class="product-modal-actions">
+          <button type="button" class="btn btn-outline" onclick="closeStudentModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Student</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+  <script src="../js/staff.js"></script>
+</body>
+</html>
